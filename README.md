@@ -1,8 +1,6 @@
 # Hi, I’m Jamal
 
-I’m a software engineer based in Accra, Ghana. At **Aijalons**, I build full-stack web applications with Next.js, TypeScript, and Node.js.
-
-I also teach robotics and STEM. In one [classroom exercise](https://new-portfolio-virid-eta.vercel.app/#teaching), students investigate why a rover drifts to one side even when both motors are set to the same speed.
+I’m a software engineer based in Kumasi, Ghana. At **Aijalons**, I build full-stack web applications with Next.js, TypeScript, and Node.js.
 
 ## Selected projects
 
