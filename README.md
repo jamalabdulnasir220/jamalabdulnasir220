@@ -1,42 +1,13 @@
-# Hi, I’m Jamal 👋
-**Fullstack Engineer · MERN Stack (MongoDB, Express, React and Node)**  
-Building polished web apps, collaborating on APIs, and learning new tech.
+# Hi, I’m Jamal
 
-[![Follow on GitHub](https://img.shields.io/github/followers/jamalabdulnasir220?label=Follow&style=social)](https://github.com/jamalabdulnasir220) <!-- decorative - replace with real card below -->
+I’m a software engineer based in Accra, Ghana. At **Aijalons**, I build full-stack web applications with Next.js, TypeScript, and Node.js.
 
----
+I also teach robotics and STEM. In one [classroom exercise](https://new-portfolio-virid-eta.vercel.app/#teaching), students investigate why a rover drifts to one side even when both motors are set to the same speed.
 
-## 🔭 About Me
-- 🧑‍💻 FullStack Developer comfortable with React, TypeScript, Node, and modern state & routing libraries.
-- ⚡ I enjoy building UX-driven interfaces and integrating frontends with Node.js + MongoDB backends.
-- 🌱 Currently learning and applying Docker, more advanced backend patterns, and scalable React architectures.
+## Selected projects
 
-## 💼 Tech / Tools I Use
-- **Frontend:** React, TypeScript, Redux Toolkit / RTK Query, react-location, TailwindCSS
-- **Backend & DB:** Node.js, Express, MongoDB
-- **Dev Tools:** Git, GitHub, VS Code, Docker, AWS
-- **Other:** Jest, Playwright (tests), Vercel / Netlify (deploys)
+- **[ShowQueue](https://new-portfolio-virid-eta.vercel.app/showqueue/)** — I built a cinema seat picker and a background job that releases seats when someone leaves checkout without paying. [Code](https://github.com/jamalabdulnasir220/movieStore)
+- **[DevConnect](https://new-portfolio-virid-eta.vercel.app/devconnect/)** — The feed checks for requests in both directions so you won’t be prompted to connect with someone who’s already invited you. [Code](https://github.com/jamalabdulnasir220/devConnect)
+- **[GhanaBite](https://new-portfolio-virid-eta.vercel.app/ghanabite/)** — You can reorder last week’s lunch at today’s prices. I built the cart logic that matches past orders to the current menu. [Code](https://github.com/jamalabdulnasir220/mern-food-ordering-app-frontend)
 
-## 📊 GitHub Stats
-<!-- Replace USERNAME with your GitHub username -->
-<img align="left" alt="Jamal's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jamalabdulnasir220&show_icons=true&count_private=true&theme=dark" />
-<img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jamalabdulnasir220&layout=compact&theme=dark" />
-
-<!-- Optional streak / contribution cards -->
-<br clear="left"/>
-
-
-
-## 📫 How to reach me
-- Email: `techwithjamal@gmail.com`
-- Twitter / X: [Jamal Abdul Nasir](https://x.com/jamalnazir123)
-- LinkedIn: [Jamal Abdul Nasir](https://www.linkedin.com/in/jamalabdulnasir/)
-
----
-
-
-
----
-
-*Thanks for visiting — feel free to connect!*  
-
+[Portfolio](https://new-portfolio-virid-eta.vercel.app/) · [Résumé](https://new-portfolio-virid-eta.vercel.app/resume/) · [LinkedIn](https://www.linkedin.com/in/jamalabdulnasir/) · [X](https://x.com/jamalnazir123) · [Email](mailto:techwithjamal@gmail.com)
